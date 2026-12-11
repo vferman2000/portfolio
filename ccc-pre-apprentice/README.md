@@ -10,7 +10,7 @@ From mid-October to December 11, 2026, I sent personalized cold outreach to 482 
 
 ## Live posts
 
-- [This week in maps: Esri opens ArcGIS to AI agents]((https://www.linkedin.com/feed/update/urn:li:activity:7534714209066999808/))
+- [This week in maps: Esri opens ArcGIS to AI agents](https://www.linkedin.com/feed/update/urn:li:activity:7534714209066999808/))
 - [Advice from a GeoAI specialist: don't rebuild the base map](https://www.linkedin.com/feed/update/urn:li:activity:7534457593386287104/))
 - [I asked an AI assistant for bus directions in Mexico City and got lost](https://www.linkedin.com/feed/update/urn:li:activity:7534329732029591552/))
 - [San Diego scores 28 out of 100 for biking](https://www.linkedin.com/feed/update/urn:li:activity:7533610077681922048/))
