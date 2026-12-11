@@ -13,7 +13,7 @@ From mid-October to December 11, 2026, I sent personalized cold outreach to 482 
 - [This week in maps: Esri opens ArcGIS to AI agents]((https://www.linkedin.com/feed/update/urn:li:activity:7534714209066999808/))
 - [Advice from a GeoAI specialist: don't rebuild the base map](https://www.linkedin.com/feed/update/urn:li:activity:7534457593386287104/))
 - [I asked an AI assistant for bus directions in Mexico City and got lost](https://www.linkedin.com/feed/update/urn:li:activity:7534329732029591552/))
-- [San Diego scores 28 out of 100 for biking]([PASTE-LINK](https://www.linkedin.com/feed/update/urn:li:activity:7533610077681922048/))
+- [San Diego scores 28 out of 100 for biking](https://www.linkedin.com/feed/update/urn:li:activity:7533610077681922048/))
 - [Action is what has moved my career every time](https://www.linkedin.com/feed/update/urn:li:activity:7533237972234747904/))
 - [What I learned from a mock discovery call with Wilson Waithaka](https://www.linkedin.com/feed/update/urn:li:activity:7525619077541896192/))
 - [AI found a PHP security flaw: what it means for automation](https://www.linkedin.com/feed/update/urn:li:activity:7519467307962785792/))
