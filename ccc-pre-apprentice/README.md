@@ -24,7 +24,7 @@ From mid-October to December 11, 2026, I sent personalized cold LinkedIn outreac
 
 ## Contact
 
-[LinkedIN](https://www.linkedin.com/in/veronicaferman/)
+[LinkedIn](https://www.linkedin.com/in/veronicaferman/)
 
 
 
