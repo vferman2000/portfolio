@@ -20,7 +20,7 @@ From mid-October to December 11, 2026, I sent personalized cold LinkedIn outreac
 
 ## Resume
 
-[View my resume (Google Drive)](PASTE-LINK)
+[View my resume (Google Drive)](https://drive.google.com/file/d/1ITyd5nJgwhg_DxfHk2TIeN4Z60jUwHje/view?usp=sharing)
 
 ## Contact
 
